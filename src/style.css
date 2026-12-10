@@ -1,0 +1,185 @@
+:root {
+    --negro: #000;
+    --gris: #3a3744;
+    --gris2: #4B4560;
+    --gris3: #55525F;
+    --gris4: #6E6A78;
+    --gris-claro: #CACACA;
+    --casi-blanco: #F5F4F8;
+    --blanco: #FFFFFF;
+    --rosa: #FFB3DE;
+    --violeta: #C7B5FF;
+    --azul: #9FDFFF;
+    --verde: #B2F0D3;
+    --amarillo: #FFE19C;
+    --gradiente-fondos-oscuro: linear-gradient(135deg, rgba(255, 179, 222, 0.3), rgba(199, 181, 255, 0.3), rgba(159, 223, 255, 0.3), rgba(178, 240, 211, 0.3));
+    --gradiente-fondos-mid: linear-gradient(135deg, rgba(255, 179, 222, 0.55), rgba(199, 181, 255, 0.55), rgba(159, 223, 255, 0.55), rgba(178, 240, 211, 0.55));
+    --gradiente-fondos-claro: linear-gradient(135deg, rgba(255, 179, 222, 0.9), rgba(199, 181, 255, 0.9), rgba(159, 223, 255, 0.9), rgba(178, 240, 211, 0.9));
+    --gradiente-trazos: linear-gradient(to right, #ffb3de, #c7b5ff, #9fdfff, #b2f0d3, #ffe19c);
+}
+
+body {
+    margin: 0;
+    padding: 0;
+}
+
+
+/* 
+=============================================
+
+                CLASES GLOBALES
+
+=============================================
+*/
+
+.btn {
+    font-family: "Inter";
+    width: fit-content;
+    height: fit-content;
+    background: var(--gradiente-fondos-mid);
+    border: none;
+    color: var(--blanco);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding:10px 25px;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background: var(--gradiente-fondos-claro);
+    transform: scale(1.1);
+    transition: transform 0.2s ease-out;
+}
+
+/* 
+=============================================
+
+                HEADER MENU
+
+=============================================
+*/
+
+.header-menu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1vh 2%;
+    background: var(--casi-blanco);
+}
+
+/* Imagotipo */
+
+.imagotipo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: fit-content;
+}
+
+.imagotipo img {
+    width: 40px;
+    height: 40px;
+}
+
+.imagotipo p {
+    font-family: "Space Grotesk";
+    font-weight: bold;
+}
+
+/* Anclas */
+
+.anclas {
+    display: flex;
+    align-items: center;
+    gap: 5vw;
+}
+
+.anclas a {
+    font-family: "Inter";
+    font-size: small;
+    text-decoration: none;
+    color: var(--gris4);
+}
+
+.anclas a:hover {
+    color: var(--gris);
+}
+
+.anclas .descargar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    padding:10px 25px;
+    gap:5px;
+    border: none;
+    border-radius: 8px;
+}
+
+.anclas .descargar:hover {
+    cursor: pointer;
+    background: var(--gradiente-fondos-oscuro);
+    border-color: var(--amarillo);
+    border: none;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+
+/* 
+=============================================
+
+                    HERO
+
+=============================================
+*/
+
+.hero {
+    width: 100vw;
+    height: 80vh;
+}
+
+/* Fondo */
+
+.hero .hero-background {
+    position: absolute;
+    width: 100vw;
+    height: 80vh;
+}
+
+.hero .hero-background video {
+    width: 100vw;
+    height: 80vh;
+    object-fit: fill;
+}
+
+/* Contenido */
+
+.hero .hero-content {
+    position: absolute;
+    background: rgba(0, 0, 0, 0.4);
+    color: var(--casi-blanco);
+    width: 100vw;
+    height: 80vh;
+    padding: 0 10vw;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 25px;
+}
+
+.hero .hero-content * {
+    margin: 0;
+}
+
+.hero .hero-content h1 {
+    font-family: "Space Grotesk";
+    font-size: 4.5rem;
+}
+
+.hero .hero-content h3 {
+    font-family: "Inter";
+}
