@@ -19,8 +19,8 @@
         <div class="anclas">
             <a href="#">Acerca del proyecto</a>
             <a href="#">Equipo</a>
-            <a href="#">Roadmap</a>
             <a href="#resultados">Resultados y galería</a>
+            <a href="#">Desarrollo</a>
             <a href="#">Contacto</a>
             <button class="descargar">
                 <a href="#">Descargar</a>
@@ -84,7 +84,6 @@
 
     <div class="equipo">
         <h2>Conoce al equipo</h2>
-        <div class="card-horizontal"></div>
         <div class="cards">
             <div class="card">
                 <img src="../assets/imgs/alex.png" alt="">
@@ -124,13 +123,11 @@
             </div>
         </div>
     </div>
-
-    <!-- Va después de "Proceso de desarrollo" -->
     <div class="resultados" id="resultados">
         <h2>Resultados y galería</h2>
 
         <figure class="resultados-video">
-            <video src="../assets/videos/Hero sounds good.mp4" controls muted loop></video>
+            <video src="../assets/videos/Hero sounds good.mp4" controls loop></video>
             <figcaption>Video de presentación de Sounds Good.</figcaption>
         </figure>
 
@@ -153,5 +150,171 @@
             </figure>
         </div>
     </div>
+    <div class="proceso-desarrollo">
+        <h2>Proceso de desarrollo</h2>
+        <div class="step-cards">
+            <div class="step-card" id="primer-paso">
+                <div class="numero">
+                    <h2>1</h2>
+                </div>
+                <div class="step-card-texto">
+                    <h3>Arranque y prototipado</h3>
+                    <p>Se creó la estructura del repo dividido en dos módulos: el motor en C++ y la app de electron. Originalmente el motor usaba PortAudio con un addon de Node, luego se cambió PortAudio por JUCE.</p>
+                </div>
+            </div>
+            <div class="step-card" id="segundo-paso">
+                <div class="step-card-texto">
+                    <h3>Cimientos</h3>
+                    <p>Se conectó el motor con electron, se montó la infrraestructura de pruebas y se configuró CI en Github Actions. A partir de los mockups de Figma, se hizo la interfaz base con navegación junto con algunas funcionalidades básicas.</p>
+                </div>
+                <div class="numero">
+                    <h2>2</h2>
+                </div>
+            </div>
+            <div class="step-card" id="tercer-paso">
+                <div class="numero">
+                    <h2>3</h2>
+                </div>
+                <div class="step-card-texto">
+                    <h3>Núcleo del editor</h3>
+                    <p>Se implementaron las funcionalidades principales: importación de audios, visualización de la onda, reproducción, edición de pistas y clips, grabación, etc.</p>
+                </div>
+            </div>
+            <div class="step-card" id="cuarto-paso">
+                <div class="step-card-texto">
+                    <h3>Exportación y backend</h3>
+                    <p>Exportación de proyectos en formato WAV, FLAC y OGG. Se agregó un backend local en docker con cuentas, acceso a la biblioteca de Freesound y "Tus audios".</p>
+                </div>
+                <div class="numero">
+                    <h2>4</h2>
+                </div>
+            </div>
+            <div class="step-card" id="quinto-paso">
+                <div class="numero">
+                    <h2>5</h2>
+                </div>
+                <div class="step-card-texto">
+                    <h3>Despliegue (pendiente)</h3>
+                    <p>Despliegue del backend de la aplicación en la nube (AWS). Build final y lanzamiento de la aplicación al público.</p>
+                </div>
+            </div>
+            <div class="step-card" id="sexto-paso">
+                
+                <div class="step-card-texto">
+                    <h3>Un reto y como lo superamos</h3>
+                    <p>No encontrabamos como conectar el motor en C++ con la app Electron. el addon buscaba node.exe, pero en Electron el proceso se llama electron.exe, así que no cargaba.
+                        La solucion fue un delay-load hook que le pasa al addon el ejecutable que está corriendo.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tecnologias">
+        <h2>Stack tecnológico</h2>
+        <div class="cards">
+            <div class="fila">
+                <div class="card">
+                    <img src="../assets/imgs/juce.png" alt="">
+                    <div class="card-texto">
+                        <h3>Juce</h3>
+                        <p>Framework multiplataforma usado para el desarrollo de aplicaciones móviles y de escritorio con C++.</p>
+                        <a href="https://juce.com/">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/electron.webp" alt="">
+                    <div class="card-texto">
+                        <h3>Electron</h3>
+                        <p>Permite el desarrollo de aplicaciones de escritorio usando componentes originalmente destinados a aplicaciones web.</p>
+                        <a href="https://www.electronjs.org/">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/soundtouch.jpg" alt="">
+                    <div class="card-texto">
+                        <h3>SoundTouch</h3>
+                        <p>Librería de código abierto de procesamiento de audio. Cuenta con funciones como manipulación de tempo, tono, etc.</p>
+                        <a href="https://www.surina.net/soundtouch/">Visitar sitio</a>
+                    </div>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="card">
+                    <img src="../assets/imgs/express.png" alt="">
+                    <div class="card-texto">
+                        <h3>Express.js</h3>
+                        <p>Framework de aplicaciones web backend para Node.js. Diseñado para la construcción de aplicaciones web y APIs.</p>
+                        <a href="https://expressjs.com/">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/playwright.png" alt="">
+                    <div class="card-texto">
+                        <h3>Playwright</h3>
+                        <p>Herramienta de código abierto para automatizar navegadores web, ejecutar pruebas end-to-end y apoyar flujos con agentes de IA.</p>
+                        <a href="https://playwright.dev/">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/aws.webp" alt="">
+                    <div class="card-texto">
+                        <h3>AWS</h3>
+                        <p>Colección de servicios en la nube pública que en conjunto forman una plataforma de computación en la nube.</p>
+                        <a href="https://aws.amazon.com">Visitar sitio</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="contacto">
+        <h2>Contacto</h2>
+        <div class="card">
+            <form>
+                <label for="i-nombre">Nombre completo</label>
+                <input type="text" id="i-nombre" name="nombre" placeholder="Nombre completo" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="i-correo" name="correo" placeholder="example@mail.com" required>
+
+                <label for="telefono">Número telefónico</label>
+                <input type="tel" id="i-tel" name="telefono" placeholder="1111111111" required>
+
+                <label for="institucion">Institución u organización</label>
+                <input type="text" id="i-ins" name="institucion" placeholder="Escribe aquí el nombre de tu institución u organización">
+
+                <label for="motivo">Motivo de contacto</label>
+                <select name="motivo" id="i-motivo" required>
+                    <option value="default">Selecciona una opción</option>
+                    <option value="info">Quiero más información</option>
+                    <option value="colaborar">Quiero colaborar en el proyecto</option>
+                    <option value="inversion">Quiero invertir o patrocinar el proyecto</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="i-mensaje" placeholder="Escribe aquí tu mensaje" required>Hola</textarea>
+
+                <div class="aviso">
+                    <input type="checkbox" name="priv" id="i-priv">
+                    <label for="priv">Acepto que mis datos se usen solo para responder este mensaje</label>
+                </div>
+                
+                <p id="aviso-campos">Campos vacíos: </p>
+                <p id="confirmacion-envio">¡Gracias! Te responderemos pronto</p>
+
+                <button class="btn" type="submit" id="b-submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="pie-de-pagina">
+        <div class="imagotipo">
+            <img src="../assets/imgs/SG logo.png" alt="Sounds Good">
+            <p>SoundsGood</p>
+        </div>
+        <p>Alejandro Ayala · Julio Santamaría · Mauricio Moreira · Miguel Martín</p>
+        <p>Desarrollo Web · Universidad Modelo · 2026</p>
+    </footer>
+    <script src="app.js"></script>
 </body>
 </html>
