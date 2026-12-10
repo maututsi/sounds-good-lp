@@ -160,11 +160,12 @@ body {
 
 .hero .hero-content {
     position: absolute;
-    background: rgba(0, 0, 0, 0.4);
+    box-sizing: border-box;
+    background: rgba(0, 0, 0, 0.6);
     color: var(--casi-blanco);
     width: 100vw;
     height: 80vh;
-    padding: 0 10vw;
+    padding: 0 0 0 10vw;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -183,3 +184,13 @@ body {
 .hero .hero-content h3 {
     font-family: "Inter";
 }
+
+
+/* 
+=============================================
+
+                    EQUIPO
+
+=============================================
+*/
+
