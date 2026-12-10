@@ -194,7 +194,37 @@ body {
 =============================================
 */
 
-.acerca-del-proyecto 
+.acerca-del-proyecto  {
+   box-sizing: border-box;
+    display: flex;
+    padding: 5vh 5vw 5vw 5vw;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    width: 100vw;
+    font-family: "Space Grotesk";
+}
+
+.acerca-del-proyecto p{
+    font-family: "Inter";
+}
+
+
+
+.acerca-del-proyecto .card{
+    margin-bottom: 20px;
+    width: 70vw;
+    box-sizing: border-box;
+    display: inline;
+    justify-content: left;
+}
+
+
+.acerca-del-proyecto .card:hover{
+    background: var(--gradiente-fondos-mid);
+    
+}
+
 
 /* 
 =============================================
@@ -204,3 +234,84 @@ body {
 =============================================
 */
 
+.equipo {
+    box-sizing: border-box;
+    display: flex;
+    padding: 5vh 5vw 5vw 5vw;
+    flex-direction: column;
+    align-items: center;
+    justify-content: top;
+    width: 100vw;
+}
+
+.equipo h2 {
+    font-family: "Space Grotesk";
+    font-size: 2.5rem;
+}
+
+/* Cards */
+
+.cards {
+    background: var(--gradiente-fondos-mid);
+    display: flex;
+    box-sizing: border-box;
+    padding: 50px;
+    gap: 5vw;
+    width: 90%;
+    overflow-y: scroll;
+    overflow-x: scroll;
+    border-radius: 25px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--casi-blanco);
+    width: 35vw;
+    min-width: 250px;
+    min-height: fit-content;
+    max-height: 65vh;
+    box-sizing: border-box;
+    padding: 35px 20px 30px 20px;
+    border-radius: 20px;
+    gap: 25px;
+    box-shadow: 4px 4px 2px 1px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+    width: 80%;
+    height: 30%;
+    border-radius: 15px;
+}
+
+/* Card texto */
+
+.card .card-texto {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.card .card-texto * {
+    text-align: left;
+    margin: 0;
+}
+
+.card .card-texto h3 {
+    font-family: "Space Grotesk";
+    font-size: x-large;
+}
+
+.card .card-texto h4 {
+    font-family: "Inter";
+    font-weight: bolder;
+    font-size: 1rem;
+}
+
+.card .card-texto p {
+    color: var(--gris3);
+    font-family: "Inter";
+    font-size: smaller;
+}
