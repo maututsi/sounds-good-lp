@@ -315,3 +315,65 @@ body {
     font-family: "Inter";
     font-size: smaller;
 }
+
+/*
+=============================================
+
+                RESULTADOS Y GALERÍA
+
+=============================================
+*/
+
+.resultados {
+    box-sizing: border-box;
+    display: flex;
+    padding: 5vh 5vw 5vw 5vw;
+    flex-direction: column;
+    align-items: center;
+    width: 100vw;
+    gap: 40px;
+}
+
+.resultados h2 {
+    font-family: "Space Grotesk";
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.resultados figure {
+    margin: 0;
+    background: var(--casi-blanco);
+    border-radius: 20px;
+    padding: 15px;
+    box-sizing: border-box;
+    box-shadow: 4px 4px 2px 1px rgba(0, 0, 0, 0.2);
+}
+
+.resultados img,
+.resultados video {
+    width: 100%;
+    border-radius: 15px;
+    display: block;
+}
+
+.resultados figcaption {
+    font-family: "Inter";
+    font-size: smaller;
+    color: var(--gris3);
+    margin-top: 10px;
+}
+
+.resultados-video {
+    width: 70vw;
+}
+
+.galeria {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    width: 90%;
+    background: var(--gradiente-fondos-mid);
+    padding: 50px;
+    box-sizing: border-box;
+    border-radius: 25px;
+}
