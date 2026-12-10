@@ -396,7 +396,12 @@ body {
 }
 
 #quinto-paso {
-    background: var(--amarillo);
+    background: var(--casi-blanco);
+    border: dashed var(--amarillo);
+}
+
+#quinto-paso p {
+    color: var(--gris4);
 }
 
 #quinto-paso:hover {
@@ -425,10 +430,24 @@ body {
     color: var(--blanco);
 }
 
-/* Tecnologías */
+/* 
+=============================================
+
+                TECNOLOGÍAS
+
+=============================================
+*/
 
 .tecnologias {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     text-align: center;
+}
+
+.tecnologias h2 {
+    font-family: "Space Grotesk";
+    font-size: 2.5rem;
 }
 
 .tecnologias a {
