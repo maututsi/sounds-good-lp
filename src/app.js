@@ -38,6 +38,14 @@ function validarFormulario() {
     }
 
     avisoCampos.textContent = avisoCampos.textContent.replace(", .", ".");
+
+    if (avisoCampos.style.visibility === "hidden") {
+        obligatorios.forEach((input), () => {
+            input.value = input.defaultValue;
+        })
+
+        getElement("confirmacion-envio").style.visibility = "visible";
+    }
 }
 
 const btnSubmit = document.getElementById("b-submit");

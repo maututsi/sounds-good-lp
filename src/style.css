@@ -547,5 +547,11 @@ body {
 #aviso-campos {
     font-size: x-small;
     color: #FF7575;
+    visibility:hidden;
+}
+
+#confirmacion-envio {
+    font-size: x-small;
+    color: var(--verde);
     visibility: hidden;
 }
