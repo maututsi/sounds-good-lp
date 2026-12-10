@@ -64,8 +64,10 @@ body {
 
 .header-menu {
     display: flex;
+    width: 100vw;
     justify-content: space-between;
     align-items: center;
+    box-sizing: border-box;
     padding: 1vh 2%;
     background: var(--casi-blanco);
 }
@@ -274,4 +276,146 @@ body {
     color: var(--gris3);
     font-family: "Inter";
     font-size: smaller;
+}
+
+
+/* 
+=============================================
+
+                PROCESO DEV
+
+=============================================
+*/
+
+.proceso-desarrollo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.proceso-desarrollo h2 {
+    font-family: "Space Grotesk";
+    font-size: 2.5rem;
+}
+
+/* Step cards */
+
+.step-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 5vh;
+}
+
+/* Step card */
+
+.step-card {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    width: 50vw;
+    height: fit-content;
+    box-sizing: border-box;
+    padding: 25px 50px;
+    border-radius: 25px;
+}
+
+#primer-paso {
+    background: var(--rosa);
+}
+
+#primer-paso:hover {
+    transform: translateX(-2vw);
+    transition: transform 1s;
+}
+
+#segundo-paso {
+    background: var(--violeta);
+}
+
+#segundo-paso:hover {
+    transform: translateX(2vw);
+    transition: transform 1s;
+}
+
+#tercer-paso {
+    background: var(--azul);
+}
+
+#tercer-paso:hover {
+    transform: translateX(-2vw);
+    transition: transform 1s;
+}
+
+#cuarto-paso {
+    background: var(--verde);
+}
+
+#cuarto-paso:hover {
+    transform: translateX(2vw);
+    transition: transform 1s;
+}
+
+#quinto-paso {
+    background: var(--amarillo);
+}
+
+#quinto-paso:hover {
+    transform: translateX(-2vw);
+    transition: transform 1s;
+}
+
+.step-card-texto {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.step-card h3, p {
+    margin: 0;
+}
+
+.step-card h3 {
+    font-family: "Space Grotesk";
+    font-size: x-large;
+    color: var(--gris2);
+}
+
+.step-card p {
+    font-family: "Inter";
+    color: var(--blanco);
+}
+
+/* Tecnologías */
+
+.tecnologias {
+    text-align: center;
+}
+
+.tecnologias a {
+    font-family: "Inter";
+    font-size: x-small;
+}
+
+.tecnologias .cards {
+    flex-direction: column;
+    align-items: center;
+    width: fit-content;
+    background: var(--casi-blanco);
+}
+
+.tecnologias .card {
+    flex-direction: row;
+    width: fit-content;
+    max-width: 400px;
+    background: var(--blanco);
+}
+
+.tecnologias .card img {
+    width: 40%;
+}
+
+.tecnologias .fila {
+    display: flex;
+    align-items: center;
+    gap: 3vw;
 }
