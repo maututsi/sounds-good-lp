@@ -174,61 +174,101 @@
         </div>
     </div>
     <div class="tecnologias">
-            <h2>Stack tecnológico</h2>
-            <div class="cards">
-                <div class="fila">
-                    <div class="card">
-                        <img src="../assets/imgs/juce.png" alt="">
-                        <div class="card-texto">
-                            <h3>Juce</h3>
-                            <p>Framework multiplataforma usado para el desarrollo de aplicaciones móviles y de escritorio con C++.</p>
-                            <a href="https://juce.com/">Visitar sitio</a>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <img src="../assets/imgs/electron.webp" alt="">
-                        <div class="card-texto">
-                            <h3>Electron</h3>
-                            <p>Permite el desarrollo de aplicaciones de escritorio usando componentes originalmente destinados a aplicaciones web.</p>
-                            <a href="https://www.electronjs.org/">Visitar sitio</a>
-                        </div>
-                    </div>
-                    <div class="card">
-                        <img src="../assets/imgs/soundtouch.jpg" alt="">
-                        <div class="card-texto">
-                            <h3>SoundTouch</h3>
-                            <p>Librería de código abierto de procesamiento de audio. Cuenta con funciones como manipulación de tempo, tono, etc.</p>
-                            <a href="https://www.surina.net/soundtouch/">Visitar sitio</a>
-                        </div>
+        <h2>Stack tecnológico</h2>
+        <div class="cards">
+            <div class="fila">
+                <div class="card">
+                    <img src="../assets/imgs/juce.png" alt="">
+                    <div class="card-texto">
+                        <h3>Juce</h3>
+                        <p>Framework multiplataforma usado para el desarrollo de aplicaciones móviles y de escritorio con C++.</p>
+                        <a href="https://juce.com/">Visitar sitio</a>
                     </div>
                 </div>
-                <div class="fila">
-                    <div class="card">
-                        <img src="../assets/imgs/express.png" alt="">
-                        <div class="card-texto">
-                            <h3>Express.js</h3>
-                            <p>Framework de aplicaciones web backend para Node.js. Diseñado para la construcción de aplicaciones web y APIs.</p>
-                            <a href="https://expressjs.com/">Visitar sitio</a>
-                        </div>
+                <div class="card">
+                    <img src="../assets/imgs/electron.webp" alt="">
+                    <div class="card-texto">
+                        <h3>Electron</h3>
+                        <p>Permite el desarrollo de aplicaciones de escritorio usando componentes originalmente destinados a aplicaciones web.</p>
+                        <a href="https://www.electronjs.org/">Visitar sitio</a>
                     </div>
-                    <div class="card">
-                        <img src="../assets/imgs/playwright.png" alt="">
-                        <div class="card-texto">
-                            <h3>Playwright</h3>
-                            <p>Herramienta de código abierto para automatizar navegadores web, ejecutar pruebas end-to-end y apoyar flujos con agentes de IA.</p>
-                            <a href="https://playwright.dev/">Visitar sitio</a>
-                        </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/soundtouch.jpg" alt="">
+                    <div class="card-texto">
+                        <h3>SoundTouch</h3>
+                        <p>Librería de código abierto de procesamiento de audio. Cuenta con funciones como manipulación de tempo, tono, etc.</p>
+                        <a href="https://www.surina.net/soundtouch/">Visitar sitio</a>
                     </div>
-                    <div class="card">
-                        <img src="../assets/imgs/aws.webp" alt="">
-                        <div class="card-texto">
-                            <h3>AWS</h3>
-                            <p>Colección de servicios en la nube pública que en conjunto forman una plataforma de computación en la nube.</p>
-                            <a href="https://aws.amazon.com">Visitar sitio</a>
-                        </div>
+                </div>
+            </div>
+            <div class="fila">
+                <div class="card">
+                    <img src="../assets/imgs/express.png" alt="">
+                    <div class="card-texto">
+                        <h3>Express.js</h3>
+                        <p>Framework de aplicaciones web backend para Node.js. Diseñado para la construcción de aplicaciones web y APIs.</p>
+                        <a href="https://expressjs.com/">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/playwright.png" alt="">
+                    <div class="card-texto">
+                        <h3>Playwright</h3>
+                        <p>Herramienta de código abierto para automatizar navegadores web, ejecutar pruebas end-to-end y apoyar flujos con agentes de IA.</p>
+                        <a href="https://playwright.dev/">Visitar sitio</a>
+                    </div>
+                </div>
+                <div class="card">
+                    <img src="../assets/imgs/aws.webp" alt="">
+                    <div class="card-texto">
+                        <h3>AWS</h3>
+                        <p>Colección de servicios en la nube pública que en conjunto forman una plataforma de computación en la nube.</p>
+                        <a href="https://aws.amazon.com">Visitar sitio</a>
                     </div>
                 </div>
             </div>
         </div>
+    </div>
+    <div class="contacto">
+        <h2>Contacto</h2>
+        <div class="card">
+            <form>
+                <label for="i-nombre">Nombre completo</label>
+                <input type="text" id="i-nombre" name="nombre" placeholder="Nombre completo" required>
+
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="i-correo" name="correo" placeholder="example@mail.com" required>
+
+                <label for="telefono">Número telefónico</label>
+                <input type="tel" id="i-tel" name="telefono" placeholder="1111111111" required>
+
+                <label for="institucion">Institución u organización</label>
+                <input type="text" id="i-ins" name="institucion" placeholder="Escribe aquí el nombre de tu institución u organización">
+
+                <label for="motivo">Motivo de contacto</label>
+                <select name="motivo" id="i-motivo" required>
+                    <option value="default">Selecciona una opción</option>
+                    <option value="info">Quiero más información</option>
+                    <option value="colaborar">Quiero colaborar en el proyecto</option>
+                    <option value="inversion">Quiero invertir o patrocinar el proyecto</option>
+                    <option value="otro">Otro</option>
+                </select>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea name="mensaje" id="i-mensaje" placeholder="Escribe aquí tu mensaje" required>Hola</textarea>
+
+                <div class="aviso">
+                    <input type="checkbox" name="priv" id="i-priv">
+                    <label for="priv">Acepto que mis datos se usen solo para responder este mensaje</label>
+                </div>
+                
+                <p id="aviso-campos">Campos vacíos: </p>
+
+                <button class="btn" type="submit" id="b-submit">Enviar</button>
+            </form>
+        </div>
+    </div>
+    <script src="app.js"></script>
 </body>
 </html>

@@ -443,6 +443,7 @@ body {
     flex-direction: column;
     align-items: center;
     text-align: center;
+    width: 100vw;
 }
 
 .tecnologias h2 {
@@ -460,6 +461,7 @@ body {
     align-items: center;
     width: fit-content;
     background: var(--casi-blanco);
+    overflow-x: scroll;
 }
 
 .tecnologias .card {
@@ -477,4 +479,73 @@ body {
     display: flex;
     align-items: center;
     gap: 3vw;
+}
+
+
+/* 
+=============================================
+
+                CONTACTO
+
+=============================================
+*/
+
+.contacto {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.contacto h2 {
+    font-family: "Space Grotesk";
+    font-size: 2.5rem;
+}
+
+/* Formulario */
+
+.contacto .card {
+    width: 50vw;
+    max-height: none;
+    height: fit-content;
+}
+
+.contacto .card form {
+    font-family: "Inter";
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 15px;
+}
+
+.contacto .card form input {
+    font-family: "Inter";
+    margin-bottom: 15px;
+    height: 30px;
+}
+
+.contacto .card form select {
+    font-family: "Inter";
+    height: 30px;
+}
+
+.contacto .card form textarea {
+    font-family: "Inter";
+    min-height: 60px;
+}
+
+.contacto .card form .aviso {
+    font-size: x-small;
+    align-items: center;
+    display: flex;
+    gap: 5px;
+}
+
+.contacto .card form input[type="checkbox"] {
+    margin: 0;
+}
+
+#aviso-campos {
+    font-size: x-small;
+    color: #FF7575;
+    visibility: hidden;
 }
